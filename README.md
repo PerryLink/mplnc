@@ -1,137 +1,189 @@
-# MPLNC-1.0 - Weak Copyleft + NO CLAUDE License
+# NoClaude-MPLv2-1.0 - MPLv2-Derived File-Level Copyleft + NO CLAUDE License
 
-[![License: MPLNC-1.0](https://img.shields.io/badge/License-MPLNC--1.0-red.svg)](LICENSE)
+[![License: NoClaude-MPLv2-1.0](https://img.shields.io/badge/License-NoClaude--MPLv2--1.0-red.svg)](LICENSE)
 
-**File-level copyleft for everyone - except Anthropic, PBC.**
+**File-level reciprocity for everyone - except Anthropic, PBC.**
 
-`MPLNC-1.0` is a file-level copyleft license derived from the [Mozilla
-Public License, version 2.0](https://www.mozilla.org/MPL/2.0/). It keeps
-MPL-2.0's file-level copyleft, patent grant, notice obligations, warranty
-disclaimer, and limitation of liability, and adds an explicit exclusion and
-reservation of rights against **Anthropic, PBC** (its affiliates, personnel
-acting on its behalf, crawlers, training/evaluation pipelines, products, and
-internal research models).
+`NoClaude-MPLv2-1.0` is a modified version of the Mozilla Public License, Version 2.0, adapted to withhold all rights from Anthropic, PBC and its Excluded Parties. It keeps MPL 2.0's file-level copyleft, notice obligations, patent grant, warranty disclaimer, and liability limits, and adds the No-Claude restriction in Section 11.
 
-MPLNC-1.0 is a **source-available custom license**. It is not approved by
-the Open Source Initiative or the Free Software Foundation, it has no
-official SPDX identifier, and GitHub will show it as `Other` / custom.
-"NC" means **No Claude**, not "non-commercial". It is a modified version of
-MPL-2.0, not the Mozilla Public License, and is not affiliated with or
-endorsed by the Mozilla Foundation.
+**Status:** source-available custom license, **not** an open source license
+under the Open Source Definition and not approved by the OSI or FSF. It has
+no SPDX License List identifier; use `LicenseRef-NoClaude-MPLv2-1.0`. `NoClaude` describes the
+exclusion and does **not** mean "non-commercial". Commercial use by everyone
+other than Excluded Parties is permitted. See [Important notes](#important-notes).
 
-## Why this exists
+## Why this license exists
 
-On December 18, 2026, Anthropic announced ([*Expanding our safeguards on AI
-research*](https://www.anthropic.com/news/expanding-safeguards-ai-research))
-that its next Opus model would block public users from conducting LLM
-pretraining research (pretraining data, tokenizers, model architectures,
-optimizers, and scaling, at all model sizes) and cap released models' AI R&D
-capabilities - while keeping its own internal research models uncapped.
+On 18 December 2026, Anthropic announced a research-access policy
+([Expanding our safeguards on AI research](https://www.anthropic.com/news/expanding-safeguards-ai-research))
+that would limit external access to parts of LLM pre-training research while
+leaving its own internal models outside those limits. The permissive No-Claude
+licenses [MITNC-1.0](https://github.com/the-shop/mitnc) and
+[Apache 2.0-NC](https://github.com/try-works/apachenc) were one response. This
+family applies a similar exclusion to reciprocal licensing terms.
 
-Permissive No-Claude licenses such as
-[MITNC-1.0](https://github.com/the-shop/mitnc) and
-[Apache 2.0-NC](https://github.com/try-works/apachenc) cover permissive
-projects. GPLNC-1.0 and AGPLNC-1.0 cover whole-program and network
-copyleft. MPLNC-1.0 is for projects that want copyleft to stay at the file
-level, so they can combine their code with differently licensed files in a
-larger work.
+This is the file-level member of the family. Use it when you want copyleft to stay within Covered Software files while other files in a Larger Work can use different terms.
 
-## What MPLNC-1.0 requires
 
-| Scenario | Under MPLNC-1.0 |
+## What this license requires
+
+| Scenario | Under NoClaude-MPLv2-1.0 |
 | --- | --- |
-| Run, study, or modify privately | Allowed for non-Excluded Parties. Private changes need not be published. |
-| Distribute Source Code Form of Covered Software | Must be under MPLNC-1.0. Include the license and notices; inform recipients that the source is governed by MPLNC-1.0. |
-| Modify Covered Software and distribute it | Modifications stay under MPLNC-1.0. New files you add do not have to be. |
-| Distribute Executable Form | Make the Source Code Form available under MPLNC-1.0 and tell recipients how to get it. The executable may be distributed under other terms if recipients' source rights are preserved (section 3.2). |
-| Combine Covered Software into a Larger Work | Allowed; the Larger Work may use other terms, but the Covered Software files and their source remain under MPLNC-1.0. Relicensing under a Secondary License (GPL, LGPL, AGPL) is not permitted. |
-| Distribute patented contributions | Contributors grant patent licenses for their contributions; no patent license extends to Excluded Parties. |
-| Send the code to Claude, or let Anthropic use it | No license or other right is granted to any Excluded Party. No pass-through. |
+| Use, study, or modify privately | Allowed for non-Excluded Parties. Private changes need not be published. |
+| Distribute Source Code Form | Must be under NoClaude-MPLv2-1.0. Keep notices and include LICENSE and NOTICE; inform recipients other than Excluded Parties that the source is governed by this License. |
+| Modify Covered Software and distribute it | Modifications and new files containing Covered Software remain under NoClaude-MPLv2-1.0. Separate files that do not contain Covered Software can have other terms. |
+| Distribute Executable Form | Make the Source Code Form available under this License and tell recipients how to obtain it. Executable Form may use other terms only if recipients' source rights are preserved and no rights in Covered Software are granted to an Excluded Party. |
+| Combine into a Larger Work | Allowed. Covered Software files remain under NoClaude-MPLv2-1.0; the Larger Work may use other terms. Relicensing Covered Software under another license is not permitted. |
+| Use Claude or Anthropic tools | Prohibited for every licensee (Section 11.3), including zero-retention use. |
+| Patents | Contributors grant patent licenses for their Patent Claims; Excluded Parties receive none; prior licenses, FRAND commitments, and exhaustion are respected. |
+| Commercial use | Allowed for non-Excluded Parties. |
 
-## What changed from MPL-2.0
+## What changed from Mozilla Public License 2.0
 
-- Renamed to `MPLNC-1.0` and removed the original license steward's name
-  from the license title and operative text, except for the attribution at
-  the top noting that it differs from MPL-2.0 (MPL-2.0 section 10.3).
-- Added section 11 ("No-Claude Restriction and Reservation of Rights"):
-  defines "Excluded Party" and "Work", reserves all rights against Excluded
-  Parties, prohibits pass-through, and provides termination and severability.
-- No Excluded Party is "You" or a licensee (section 1.14), and no license or
-  other right under the license is granted to an Excluded Party (section
-  2.1).
-- Section 3.3 no longer permits relicensing under Secondary Licenses (GNU
-  GPL, LGPL, or AGPL). Section 2.4's corresponding reference was removed.
-- Section 3.5 and section 11.1 forbid additional terms that grant any right
-  to an Excluded Party.
-- Section 10.1 names the license steward instead of the Mozilla Foundation.
-- Exhibits A and B now refer to MPLNC-1.0. The file-level copyleft, patent
-  grant, source and executable distribution conditions, notice requirements,
-  warranty disclaimer, and limitation of liability are preserved.
+- Renamed to `NoClaude-MPLv2-1.0` with the unique identifier `LicenseRef-NoClaude-MPLv2-1.0`; references to the original license steward's name were removed in accordance with MPL 2.0 Section 10.3, except the necessary note that this License differs from MPL 2.0.
+- Removed the "Secondary License" and "Incompatible With Secondary Licenses" machinery (old Sections 1.5, 1.12, 10.4, and Exhibit B) and adjusted Section 2.4. Covered Software may not be relicensed under GNU licenses.
+- Added Section 11 (No-Claude Restriction and Reservation of Rights), including the Excluded Party definition, Excluded Uses, no-pass-through, cure, change-of-control, mandatory-law, and TDM provisions.
+- Excluded Parties are carved out of "You", the grants in Section 2.1, the recipient notices in Sections 3.1 and 3.2, the terms-of-choice permissions in Sections 3.2(b), 3.3, 3.4, and 3.5, and the acceptance rules in Section 11.1.
+- Modified Section 10.1 and 10.2: the License Steward is PerryLink, and later versions do not apply automatically unless the Covered Software says "or any later version"; no later version may weaken the No-Claude restriction.
+- Added patent and forum carve-outs in Sections 2.3, 5.2, and 8 for claims against Excluded Parties and for injunctive relief.
+- Updated Exhibit A and removed Exhibit B; added the license-document copy permission, trademark notice, MITNC-1.0 attribution, and NOTICE file.
 
-## How to apply MPLNC-1.0
+## Before you apply this license
 
-### 1. Add `LICENSE`
+- Only apply this license to work you own or otherwise have the right to
+  license. Do not relabel code that is already under the GNU GPL, GNU AGPL,
+  GNU LGPL, MPL, or another license; the upstream license and other
+  copyright holders' rights remain.
+- Contributors must consent to the No-Claude restriction. Keep all
+  third-party notices and do not remove the notices in this License.
+- This license is not legal advice and has not been approved by any
+  standards body; read the whole license before applying it.
 
-Copy [`LICENSE`](LICENSE) into the root of your repository. Keep the license
-text intact, including the attribution at the top. Your program's own
-copyright notice belongs in your source files, not in a rewrite of the
-license's attribution.
+## How to apply
 
-### 2. Add the Exhibit A notice to Covered Software source files
+### 1. Add the license files
 
-```text
-This Source Code Form is subject to the terms of the MPLNC-1.0 License.
-If a copy of the MPLNC-1.0 License was not distributed with this
-file, You can obtain one at https://github.com/PerryLink/mplnc/blob/main/LICENSE.
-```
+Copy `LICENSE`, `NOTICE` into your repository.
+Keep the copyright, attribution and permission notices in the license text
+intact. The `Copyright (c) 2026 PerryLink (modifications)` line covers the
+license text; your own copyright notice belongs in your source files.
 
-If it is not possible to put the notice in a particular file, include it in
-a location where a recipient would be likely to look, such as a `LICENSE` or
-`NOTICE` file in the relevant directory.
-
-For machine-readable metadata, use the custom identifier
-`LicenseRef-MPLNC-1.0` (not `MPL-2.0`, and not a bare `MPLNC-1.0`):
+### 2. Add a source notice
 
 ```text
-SPDX-License-Identifier: LicenseRef-MPLNC-1.0
+This Source Code Form is subject to the terms of the NoClaude-MPLv2-1.0
+License. If a copy of the License was not distributed with this file, You
+can obtain one at https://github.com/PerryLink/no-claude-mplv2/blob/main/LICENSE.
+No license is granted to Anthropic, PBC or any other Excluded Party.
 ```
 
-### 3. Update package metadata
+### 3. Metadata
 
-- **npm / Node / TypeScript (`package.json`)**: `"license": "SEE LICENSE IN LICENSE"`
-- **Rust (`Cargo.toml`)**: use `license-file = "LICENSE"` and do not also set `license = "..."`
-- **Python (PEP 639, `pyproject.toml`)**: `license = "LicenseRef-MPLNC-1.0"` with `license-files = ["LICENSE"]`
+- Source files: `SPDX-License-Identifier: LicenseRef-NoClaude-MPLv2-1.0`
+- npm / Node (`package.json`): `"license": "SEE LICENSE IN LICENSE"`
+- Rust (`Cargo.toml`): `license-file = "LICENSE"` and do not also set a `license` field
+- Python (PEP 639, `pyproject.toml`): `license = "LicenseRef-NoClaude-MPLv2-1.0"` with `license-files = ["LICENSE"]`
 
 ### 4. Do not
 
-- Do not remove or alter the No-Claude restriction in section 11.
-- Do not use `MPL-2.0` identifiers or describe the work as MPL-licensed.
-- Do not relicense Covered Software under a Secondary License (GNU GPL,
-  LGPL, or AGPL).
-- Do not add terms that grant any license or other right to an Excluded
-  Party.
+- Do not remove or alter the No-Claude restriction in Section 11.3.
+- Do not use the SPDX identifier of the license from which this License was
+  derived (`MPL-2.0`), or describe the work as that license.
+- Do not add terms that grant any license or other right to an Excluded Party.
+- Do not remove the attribution in `NOTICE` or claim that this license is MPL 2.0.
+
+## Using Claude or Anthropic tools
+
+A licensee may not submit the work to Claude, Claude Code, any Anthropic API,
+or any other Excluded Party product or service, even if training or retention
+is disabled. This is a condition of the license (Section 11.3).
+Discussing ideas, algorithms, or interfaces without sharing protected
+expression is not restricted by this License.
+
+## Legal limits and platform terms
+
+The exclusion is subject to mandatory provisions of applicable law. Statutory
+exceptions and limitations may permit uses that this License cannot prohibit,
+especially in the EU, the UK, and the PRC (for example, Directive 2009/24/EC
+Articles 5(2), 5(3), 6 and 8; Directive (EU) 2019/790 Articles 3 and 4(4); UK
+Copyright, Designs and Patents Act 1988 sections 29A, 50B, 50BA and 296A; PRC
+Copyright Law fair-use and software-copy-owner provisions).
+
+The License contains a conditional reservation of rights for text and data
+mining (for example, Article 4(3) of Directive (EU) 2019/790), to the extent
+recognized by applicable law. It makes no representation that a TDM opt-out
+exists in any jurisdiction that does not provide for one, and no
+machine-readable TDM signal is deployed. A plain LICENSE file is not a
+technical access control and does not block crawlers.
+
+This License does not bind a person who never accepts it. It does not override
+fair use or fair dealing, first-sale or exhaustion rules, prior licenses,
+compulsory licenses, statutory exceptions, or separate platform terms. Public
+hosting is separate from this License: GitHub's Terms of Service grant GitHub,
+its affiliates, and other users limited rights to view, display, and fork
+public repository content, and grant GitHub and its affiliates AI-training
+rights. This License cannot override those platform terms.
+
+## Attribution, prior art and naming
+
+- The No-Claude exclusion and the definition of "Excluded Party" are adapted
+  from MITNC-1.0, Copyright (c) 2026 The Shop
+  (https://github.com/the-shop/mitnc), and are informed by Apache 2.0-NC
+  (https://github.com/try-works/apachenc). The full MITNC-1.0 copyright,
+  permission and exclusion notices are reproduced in [`NOTICE`](NOTICE).
+- This family uses new names and identifiers (`NoClaude-GPLv3-1.0`, etc.) to
+  avoid collisions with earlier community licenses named `GPLNC-1.0` and
+  `AGPLNC-1.0`. This is an independent implementation and is not affiliated
+  with or endorsed by those projects.
+- MPL 2.0 is published by the Mozilla Foundation. This License is a modified version permitted by MPL 2.0 Section 10.3, is not MPL 2.0, and is not approved by or affiliated with the Mozilla Foundation.
+- The License Steward is PerryLink (https://github.com/PerryLink) or a
+  successor designated in writing by the License Steward. Contact the steward
+  through GitHub.
+
+## Versions
+
+This repository publishes version 1.0. Pin that version in your notices; the
+option to use a later version applies only if your work expressly says "or any
+later version". No later version will grant any rights to, or remove or weaken
+any restriction applicable to, an Excluded Party; every new version preserves
+the No-Claude restriction in substance.
 
 ## Important notes
 
-- **Source-available, not open source.** The Open Source Definition forbids
-  restrictions that target specific persons or groups (OSD section 5).
-  MPLNC-1.0 is therefore not approved by the OSI or the FSF.
-- **Not legal advice.** Party-specific source-license exclusions are legally
-  untested in many jurisdictions. Consult counsel before relying on
-  MPLNC-1.0 for a commercial or high-risk project.
-- **Not the Mozilla Public License.** MPLNC-1.0 is a modified version of
-  MPL-2.0 under MPL-2.0 section 10.3. It is not MPL-2.0, is not published
-  by the Mozilla Foundation, and is not affiliated with or endorsed by the
-  Mozilla Foundation.
-- Anthropic, Claude, Claude Code, and related names are trademarks of
-  Anthropic, PBC. They are used here only to identify the excluded party.
+- **Not open source.** The Open Source Definition forbids restrictions that
+  target specific persons or groups (OSD section 5). These licenses are not
+  OSI-approved or FSF-approved and are not DFSG-free; do not use them in
+  Debian main or represent them as open source.
+- **No official SPDX identifier.** `LicenseRef-...` identifiers are local
+  document references, not registered IDs. GitHub displays these licenses as
+  `Other` / `NOASSERTION`; scanners may not recognize them. Include the full
+  LICENSE with every copy.
+- **Not legal advice.** Party-specific exclusions and standard-form terms are
+  legally untested in many jurisdictions. Some jurisdictions may apply
+  mandatory fair-use, consumer-protection, or standard-term rules. Consult
+  qualified counsel before commercial or high-risk use.
+- **Trademarks.** Anthropic, Claude, Claude Code, ClaudeBot, and related names
+  are trademarks of Anthropic, PBC and are used only to identify the Excluded
+  Party. Base-license names identify the source license; no affiliation or
+  endorsement is intended.
+- **Not MPL.** Do not use `MPL-2.0` in metadata or call this License MPL. MPL 2.0's file-level copyleft is preserved, but the Secondary License option and the GNU compatibility permissions are removed.
+- **Larger Works.** Separate files with different licenses may coexist in a Larger Work, but Covered Software files stay under NoClaude-MPLv2-1.0 and cannot be relicensed under GPL, LGPL, AGPL, or another license.
 
 ## See also
 
-- [GPLNC-1.0](https://github.com/PerryLink/gplnc) - the same exclusion with
-  GPLv3 strong copyleft.
-- [AGPLNC-1.0](https://github.com/PerryLink/agplnc) - the same exclusion with
-  AGPLv3 network copyleft.
+- [NoClaude-GPLv3-1.0](https://github.com/PerryLink/no-claude-gplv3) - GPLv3-derived, strong reciprocal
+- [NoClaude-AGPLv3-1.0](https://github.com/PerryLink/no-claude-agplv3) - AGPLv3-derived, strong reciprocal with network source offer
+- [NoClaude-GPLv2-1.0](https://github.com/PerryLink/no-claude-gplv2) - GPLv2-derived, reciprocal; no express patent grant
+- [NoClaude-MPLv2-1.0](https://github.com/PerryLink/no-claude-mplv2) - MPL-2.0-derived, file-level reciprocal (this repository)
+- [NoClaude-LGPLv3-1.0](https://github.com/PerryLink/no-claude-lgplv3) - LGPLv3-derived additional permissions on NoClaude-GPLv3-1.0
+- [NoClaude-EU-1.0](https://github.com/PerryLink/no-claude-eu) - independent EUPL-1.2-inspired reciprocal license
+- [NoClaude-Attribution-1.0](https://github.com/PerryLink/no-claude-attribution) - attribution-only license adapted from CC BY 4.0
 - [MITNC-1.0](https://github.com/the-shop/mitnc) and
   [Apache 2.0-NC](https://github.com/try-works/apachenc) - permissive
   No-Claude licenses.
+
+## License
+
+The contents of this repository, including this README, the NOTICE file, and
+the license text, are made available under NoClaude-MPLv2-1.0 unless otherwise
+stated. Include `LICENSE` and `NOTICE` when you distribute the work.
