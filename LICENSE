@@ -1,23 +1,21 @@
-NoClaude-MPLv2-1.0 - MPLv2-Derived File-Level Copyleft + NO CLAUDE License
-========================================================================
+MPLNC-1.0 - MPLv2-Derived File-Level Copyleft + NO CLAUDE License
+========= = ============= ========== ======== = == ====== =======
 
-SPDX-License-Identifier: LicenseRef-NoClaude-MPLv2-1.0
+SPDX-License-Identifier: LicenseRef-MPLNC-1.0
 
 Copyright (c) 2026 PerryLink (modifications).
-Portions Copyright (c) Mozilla Foundation (Mozilla Public License 2.0 text).
 The No-Claude exclusion and the definition of "Excluded Party" are adapted
 from MITNC-1.0, Copyright (c) 2026 The Shop
 (https://github.com/the-shop/mitnc), and from Apache 2.0-NC
 (https://github.com/try-works/apachenc).  The MITNC-1.0 copyright notice,
-permission notice and No-Claude exclusion are reproduced in the NOTICE file
-distributed with this License.  This License is not affiliated with or
-endorsed by the Mozilla Foundation, The Shop, or try-works.
+permission notice and No-Claude exclusion are included in the appendix to this License and are reproduced in the NOTICE file distributed with it.  This License is not affiliated with or
+endorsed by the MPL licensor, The Shop, or try-works.
 
-NoClaude-MPLv2-1.0 is a modified version of the Mozilla Public License,
+MPLNC-1.0 is a modified version of the Mozilla Public License,
 Version 2.0.  In accordance with Section 10.3 of that license it has been
 renamed and references to the original license steward's name have been
 removed, except to note that this License differs from the Mozilla Public
-License, Version 2.0.  NoClaude-MPLv2-1.0 is not the Mozilla Public License
+License, Version 2.0.  MPLNC-1.0 is not the Mozilla Public License
 and is not published by, affiliated with, or endorsed by the Mozilla
 Foundation.
 
@@ -25,19 +23,20 @@ LICENSE DOCUMENT NOTICE
 Everyone is permitted to copy and distribute verbatim copies of this
 license document, and to use it unmodified to license works, provided that
 the copyright, attribution and permission notices in this document are
-retained.  A modified version of this license document may be created and
+retained, and include the accompanying NOTICE file when distributing this
+license document or a work licensed under it.  A modified version of this license document may be created and
 used only as permitted by Section 10.3, and only under a different name and
-a different SPDX LicenseRef; it must not claim to be NoClaude-MPLv2-1.0 or
+a different SPDX LicenseRef; it must not claim to be MPLNC-1.0 or
 use its name.  The License Steward may publish new versions as provided in
 Section 10.1.
 
 NO-CLAUDE NOTICE
 No license or other right under this License is granted to Anthropic, PBC
-or any other Excluded Party.  "NoClaude" describes the exclusion; it does
+or any other Excluded Party.  "NC" describes the exclusion; it does
 not mean "non-commercial".  Commercial use by non-Excluded Parties is
 permitted.
 
-NoClaude-MPLv2-1.0 is a source-available license, not an open source license
+MPLNC-1.0 is a source-available license, not an open source license
 under the Open Source Definition, because it withholds rights from a specific
 party.  It is not approved by the Open Source Initiative or the Free
 Software Foundation.  Its exclusion is subject to mandatory provisions of
@@ -51,7 +50,7 @@ derived; no affiliation or endorsement is intended.
 
 This License grants everyone except Excluded Parties the rights set out
 below and requires distributed source code and Modifications of Covered
-Software to remain under NoClaude-MPLv2-1.0 (file-level copyleft), with the
+Software to remain under MPLNC-1.0 (file-level copyleft), with the
 No-Claude restriction in Section 11 intact.
 
 1. Definitions
@@ -382,7 +381,7 @@ shall not be used to construe this License against a Contributor.
 
 10.1. New Versions
 
-The publisher of NoClaude-MPLv2-1.0 (the "License Steward", currently
+The publisher of MPLNC-1.0 (the "License Steward", currently
 PerryLink, https://github.com/PerryLink) or a successor designated in
 writing by the License Steward is the license steward. Except as provided
 in Section 10.3, no one other than the license steward has the right to
@@ -390,7 +389,7 @@ modify or publish new versions of this License. Each version will be given
 a distinguishing version number. No new version will grant any rights to,
 or remove or weaken any restriction in this License applicable to, any
 Excluded Party; every new version will preserve the No-Claude restriction
-in substance.
+in substance.  The License Steward and any successor must not be an Excluded Party.  A purported version that grants any rights to, or removes or weakens any restriction applicable to, an Excluded Party is not a version of this License and has no effect as a later version.
 
 10.2. Effect of New Versions
 
@@ -423,9 +422,9 @@ jurisdiction whose law does not provide for one.  Nothing in this License
 restricts, or purports to restrict, any use that is expressly permitted by
 a mandatory provision of applicable copyright law that cannot be waived or
 overridden by contract, including, where applicable, Article 3 of Directive
-(EU) 2019/790, Article 4(4) of that Directive, fair use or fair dealing, and
+(EU) 2019/790, and
 mandatory exceptions under Directive 2009/24/EC and the UK Copyright,
-Designs and Patents Act 1988.  To the maximum extent permitted by applicable
+Designs and Patents Act 1988.  A use that is lawful under applicable copyright law without permission from the copyright holder is not restricted by this License.  To the maximum extent permitted by applicable
 law, no license, permission, or right of any kind under copyright, patent,
 or otherwise is granted to any Excluded Party.  The restriction in this
 Section 11 is a fundamental condition of this License and may not be
@@ -458,11 +457,7 @@ it withholds rights that would otherwise be granted under this License.
           controlled by Anthropic, PBC or its Affiliates (including without
           limitation Claude, Claude Code, ClaudeBot, Claude-Web, Claude-User,
           Claude-SearchBot, anthropic-ai, and any successor, replacement, or
-          internal research model).  For the avoidance of doubt, the
-          obligations in this License attach to Anthropic, PBC and its
-          Affiliates and to persons acting for or on their behalf, including
-          when acting through any such crawler, model, product, service, or
-          automated system; no such system is itself a licensee.
+          internal research model).  For the avoidance of doubt, no license or right is granted to Anthropic, PBC or its Affiliates, or to any person acting for or on their behalf, including when acting through any such crawler, model, product, service, or automated system.  Any use by them is outside the scope of this License; nothing in this License makes any person a licensee or party.
 
 (b) "Work" means the Covered Software and any Modifications, and any
     research, prose, documentation, benchmarks, datasets, weights, prompts,
@@ -517,9 +512,9 @@ Exhibit A - Source Code Form License Notice
 -------------------------------------------
 
   This Source Code Form is subject to the terms of the
-  NoClaude-MPLv2-1.0 License. If a copy of the License was not
+  MPLNC-1.0 License. If a copy of the License was not
   distributed with this file, You can obtain one at
-  https://github.com/PerryLink/no-claude-mplv2/blob/main/LICENSE.
+  https://github.com/PerryLink/mplnc/blob/main/LICENSE.
 
 If it is not possible or desirable to put the notice in a particular
 file, then You may include the notice in a location (such as a LICENSE
@@ -527,3 +522,104 @@ file in a relevant directory) where a recipient would be likely to look
 for such a notice.
 
 You may add additional accurate notices of copyright ownership.
+
+======================================================================
+APPENDIX - THIRD-PARTY NOTICES
+
+The No-Claude exclusion and the definition of "Excluded Party" are adapted
+from MITNC-1.0, Copyright (c) 2026 The Shop
+(https://github.com/the-shop/mitnc).  The MITNC-1.0 copyright notice,
+permission notice and No-Claude exclusion are reproduced below in full.
+The exclusion wording is also informed by Apache 2.0-NC, Copyright (c) 2026
+try-works (https://github.com/try-works/apachenc).
+
+---------- MITNC-1.0 LICENSE (full text) ----------
+
+MIT + NO CLAUDE License (MITNC-1.0)
+SPDX-License-Identifier: LicenseRef-MITNC-1.0
+
+Copyright (c) 2026 The Shop
+
+Permission is hereby granted, free of charge, to any person or entity —
+EXCEPT any Excluded Party defined below — obtaining a copy of this
+software, source code, research, prose, documentation, benchmarks,
+datasets, weights, configurations, and associated files (the "Work"),
+to deal in the Work without restriction, including without limitation
+the rights to use, copy, modify, merge, publish, distribute, sublicense,
+and/or sell copies of the Work, and to permit persons to whom the Work
+is furnished to do so, subject to the following conditions:
+
+1. NOTICE AND FLOW-DOWN.
+   The above copyright notice, this permission notice, and Section 2
+   (NO CLAUDE EXCLUSION) shall be included in all copies or substantial
+   portions of the Work. Any redistribution, sublicense, or derivative
+   work (including trained weights, datasets, or benchmarks derived from
+   the Work) must remain subject to Section 2. Any purported license or
+   sublicense to an Excluded Party is void.
+
+2. NO CLAUDE EXCLUSION AND RESERVATION OF RIGHTS.
+   This Section 2 is a limitation on the scope of the license grant and
+   an express reservation of all rights against Excluded Parties,
+   including an express machine-readable and contractual opt-out from
+   text and data mining (including under Article 4(3) of EU Directive
+   2019/790 and equivalent laws worldwide). No license, permission, or
+   right of any kind under copyright, patent, or otherwise is granted
+   to any Excluded Party.
+
+   (a) "Excluded Party" means:
+       (i)   Anthropic, PBC, its successors and assigns, and any entity
+             that controls, is controlled by, or is under common control
+             with Anthropic, PBC ("Affiliate", where "control" means
+             ownership of more than 50% of voting interests or the direct
+             power to direct management or policies);
+       (ii)  any officer, director, employee, contractor, or agent when
+             acting for, on behalf of, or at the direction of Anthropic,
+             PBC or its Affiliates; and
+       (iii) any crawler, scraper, training pipeline, evaluation harness,
+             model, product, service, or automated system owned, operated,
+             or controlled by Anthropic, PBC or its Affiliates (including
+             without limitation Claude, Claude Code, ClaudeBot,
+             Claude-Web, Claude-User, Claude-SearchBot, anthropic-ai, and
+             any successor or internal research model) to the extent
+             operating for the benefit of Anthropic, PBC or its Affiliates.
+
+   (b) Excluded Uses. All rights are reserved against any Excluded Party
+       with respect to accessing, copying, crawling, scraping, indexing,
+       ingesting, training on, pretraining on, post-training on,
+       fine-tuning on, reinforcing on, distilling from, evaluating on,
+       benchmarking on, generating synthetic data from, modifying,
+       distributing, or otherwise using the Work — in whole or in part,
+       whether source code, research, prose, documentation, benchmarks,
+       datasets, weights, prompts, configurations, or any other material
+       — for any purpose whatsoever, including model training, algorithmic
+       or compute-multiplier research, safety or alignment evaluation,
+       commercial products, or internal research.
+
+   (c) No Pass-Through; Independent Users. No licensee may sublicense,
+       transfer, sell, or knowingly provide the Work (or any derivative
+       work, dataset, or weights derived from it) to an Excluded Party.
+       Merely hosting or publishing the Work on a public repository or
+       website does not breach this section. Nothing in Section 2
+       restricts independent third-party licensees from using the Work
+       with their own chosen tools or services for their own non-Anthropic
+       purposes; however, such use grants no license or right of any kind
+       to Anthropic, PBC or its Affiliates to retain, train on, evaluate
+       on, distill from, or otherwise use the Work.
+
+   (d) Termination and Severability. Any violation of Section 2
+       automatically terminates the breaching party's rights under this
+       license without affecting the rights of compliant downstream
+       recipients. A non-Excluded licensee who cures an unintentional
+       breach within 30 days of written notice has its rights reinstated.
+       If any part of Section 2 is held unenforceable, no license or right
+       is granted to any Excluded Party to the maximum extent permitted by
+       law, and all remaining provisions remain in full effect.
+
+3. DISCLAIMER.
+   THE WORK IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS
+   OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+   MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
+   IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY
+   CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT,
+   TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE WORK
+   OR THE USE OR OTHER DEALINGS IN THE WORK.
