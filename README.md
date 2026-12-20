@@ -2,6 +2,8 @@
 
 *Independent project; not affiliated with or endorsed by Anthropic, PBC, the Free Software Foundation, MPL licensor, Creative Commons, or the European Union.*
 
+*PerryLink edition. Unrelated projects may use the same short license names; cite this license by its full URL and its unique LicenseRef identifier.*
+
 [![License: MPLNC-1.0](https://img.shields.io/badge/License-NC--MPLv2--1.0-red.svg)](LICENSE)
 [![declauded](https://raw.githubusercontent.com/delip/declauded/main/declauded.svg)](https://github.com/delip/declauded)
 [![NC License Family](https://img.shields.io/badge/family-NC%20licenses-blueviolet)](https://github.com/PerryLink/nc-licenses)
@@ -12,7 +14,7 @@
 
 **Status:** source-available custom license, **not** an open source license
 under the Open Source Definition and not approved by the OSI or FSF. It has
-no SPDX License List identifier; use `LicenseRef-MPLNC-1.0`. `NC` describes the
+no SPDX License List identifier; use `LicenseRef-PerryLink-MPLNC-1.0`. `NC` describes the
 exclusion and does **not** mean "non-commercial". Commercial use by everyone
 other than Excluded Parties is permitted. See [Important notes](#important-notes).
 
@@ -44,7 +46,7 @@ This is the file-level member of the family. Use it when you want copyleft to st
 
 ## What changed from Mozilla Public License 2.0
 
-- Renamed to `MPLNC-1.0` with the unique identifier `LicenseRef-MPLNC-1.0`; references to the original license steward's name were removed in accordance with MPL 2.0 Section 10.3, except the necessary note that this License differs from MPL 2.0.
+- Renamed to `MPLNC-1.0` with the unique identifier `LicenseRef-PerryLink-MPLNC-1.0`; references to the original license steward's name were removed in accordance with MPL 2.0 Section 10.3, except the necessary note that this License differs from MPL 2.0.
 - Removed the "Secondary License" and "Incompatible With Secondary Licenses" machinery (old Sections 1.5, 1.12, 10.4, and Exhibit B) and adjusted Section 2.4. Covered Software may not be relicensed under GNU licenses.
 - Added Section 11 (No-Claude Restriction and Reservation of Rights), including the Excluded Party definition, Excluded Uses, no-pass-through, cure, change-of-control, mandatory-law, and TDM provisions.
 - Excluded Parties are carved out of "You", the grant in Section 2.1, the recipient notices in Section 3.1, the terms-of-choice permissions in Sections 3.2(b), 3.3, and 3.5, and the acceptance rules in Section 11.1.
@@ -83,10 +85,10 @@ No license is granted to Anthropic, PBC or any other Excluded Party.
 
 ### 3. Metadata
 
-- Source files: `SPDX-License-Identifier: LicenseRef-MPLNC-1.0`
+- Source files: `SPDX-License-Identifier: LicenseRef-PerryLink-MPLNC-1.0`
 - npm / Node (`package.json`): `"license": "SEE LICENSE IN LICENSE"`
 - Rust (`Cargo.toml`): `license-file = "LICENSE"` and do not also set a `license` field
-- Python (PEP 639, `pyproject.toml`): `license = "LicenseRef-MPLNC-1.0"` with `license-files = ["LICENSE"]`
+- Python (PEP 639, `pyproject.toml`): `license = "LicenseRef-PerryLink-MPLNC-1.0"` with `license-files = ["LICENSE"]`
 
 ### 4. Do not
 
@@ -138,9 +140,11 @@ rights. This License cannot override those platform terms.
 - GPLNC-1.0, AGPLNC-1.0, and MPLNC-1.0 were previously used by PerryLink
   for earlier revisions of this family on 2026-12-20; those revisions are
   superseded by the current files and remain in the repositories' git history.
-  This is the PerryLink edition of these licenses. Other community licenses
-  that use the names GPLNC or AGPLNC are unrelated; use the canonical URLs in
-  [See also](#see-also) and include the full license text with any copy.
+  This is the PerryLink edition of these licenses; unrelated projects use the
+  short names GPLNC and AGPLNC for different license texts and their own
+  LicenseRef identifiers. Cite this edition by its full URL and its unique
+  `LicenseRef-PerryLink-...` identifier, and include the full license text with
+  any copy.
 - MPL 2.0 is published by the MPL licensor. This License is a modified version permitted by MPL 2.0 Section 10.3, is not MPL 2.0, and is not approved by or affiliated with the MPL licensor.
 - The License Steward is PerryLink (https://github.com/PerryLink) or a
   successor designated in writing by the License Steward. Contact the steward
