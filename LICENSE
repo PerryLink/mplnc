@@ -1,26 +1,58 @@
-MPLNC-1.0 - Weak Copyleft + NO CLAUDE License
-=============================================
+NoClaude-MPLv2-1.0 - MPLv2-Derived File-Level Copyleft + NO CLAUDE License
+========================================================================
 
-SPDX-License-Identifier: LicenseRef-MPLNC-1.0
+SPDX-License-Identifier: LicenseRef-NoClaude-MPLv2-1.0
 
-Copyright (c) 2026 PerryLink
+Copyright (c) 2026 PerryLink (modifications).
+Portions Copyright (c) Mozilla Foundation (Mozilla Public License 2.0 text).
+The No-Claude exclusion and the definition of "Excluded Party" are adapted
+from MITNC-1.0, Copyright (c) 2026 The Shop
+(https://github.com/the-shop/mitnc), and from Apache 2.0-NC
+(https://github.com/try-works/apachenc).  The MITNC-1.0 copyright notice,
+permission notice and No-Claude exclusion are reproduced in the NOTICE file
+distributed with this License.  This License is not affiliated with or
+endorsed by the Mozilla Foundation, The Shop, or try-works.
 
-MPLNC-1.0 is a modified version of the Mozilla Public License, Version
-2.0.  In accordance with Section 10.3 of that license, it has been renamed
-and the name of the original license steward has been removed, except to
-note that this license differs from the Mozilla Public License, Version
-2.0.  MPLNC-1.0 is not the Mozilla Public License, is not published by
-the Mozilla Foundation, and is not affiliated with or endorsed by the
-Mozilla Foundation.
+NoClaude-MPLv2-1.0 is a modified version of the Mozilla Public License,
+Version 2.0.  In accordance with Section 10.3 of that license it has been
+renamed and references to the original license steward's name have been
+removed, except to note that this License differs from the Mozilla Public
+License, Version 2.0.  NoClaude-MPLv2-1.0 is not the Mozilla Public License
+and is not published by, affiliated with, or endorsed by the Mozilla
+Foundation.
 
-MPLNC-1.0 is a source-available license, not an open source license under
-the Open Source Definition, because it withholds all rights from a
-specific party.  "NC" in the name means "No Claude", not "non-commercial".
+LICENSE DOCUMENT NOTICE
+Everyone is permitted to copy and distribute verbatim copies of this
+license document, and to use it unmodified to license works, provided that
+the copyright, attribution and permission notices in this document are
+retained.  A modified version of this license document may be created and
+used only as permitted by Section 10.3, and only under a different name and
+a different SPDX LicenseRef; it must not claim to be NoClaude-MPLv2-1.0 or
+use its name.  The License Steward may publish new versions as provided in
+Section 10.1.
 
-This license grants everyone except Excluded Parties the rights below and
-requires distributed source code and modifications of Covered Software to
-remain under MPLNC-1.0 (file-level copyleft), with the No-Claude
-restriction in Section 11 intact.
+NO-CLAUDE NOTICE
+No license or other right under this License is granted to Anthropic, PBC
+or any other Excluded Party.  "NoClaude" describes the exclusion; it does
+not mean "non-commercial".  Commercial use by non-Excluded Parties is
+permitted.
+
+NoClaude-MPLv2-1.0 is a source-available license, not an open source license
+under the Open Source Definition, because it withholds rights from a specific
+party.  It is not approved by the Open Source Initiative or the Free
+Software Foundation.  Its exclusion is subject to mandatory provisions of
+applicable law as stated in Section 11.
+
+TRADEMARK NOTICE
+Anthropic, Claude, Claude Code, ClaudeBot and related names are trademarks
+of Anthropic, PBC and are used only to identify the Excluded Party.  MPL
+and Mozilla are names identifying the license from which this License is
+derived; no affiliation or endorsement is intended.
+
+This License grants everyone except Excluded Parties the rights set out
+below and requires distributed source code and Modifications of Covered
+Software to remain under NoClaude-MPLv2-1.0 (file-level copyleft), with the
+No-Claude restriction in Section 11 intact.
 
 1. Definitions
 --------------
@@ -42,32 +74,22 @@ restriction in Section 11 intact.
     Form, and Modifications of such Source Code Form, in each case
     including portions thereof.
 
-1.5. "Incompatible With Secondary Licenses"
-    means
-
-    (a) that the initial Contributor has attached the notice described
-        in Exhibit B to the Covered Software; or
-
-    (b) that the Covered Software was made available under the terms of
-        version 1.1 or earlier of the License, but not also under the
-        terms of a Secondary License.
-
-1.6. "Executable Form"
+1.5. "Executable Form"
     means any form of the work other than Source Code Form.
 
-1.7. "Larger Work"
+1.6. "Larger Work"
     means a work that combines Covered Software with other material, in
     a separate file or files, that is not Covered Software.
 
-1.8. "License"
+1.7. "License"
     means this document.
 
-1.9. "Licensable"
+1.8. "Licensable"
     means having the right to grant, to the maximum extent possible,
     whether at the time of the initial grant or subsequently, any and
     all of the rights conveyed by this License.
 
-1.10. "Modifications"
+1.9. "Modifications"
     means any of the following:
 
     (a) any file in Source Code Form that results from an addition to,
@@ -77,7 +99,7 @@ restriction in Section 11 intact.
     (b) any new file in Source Code Form that contains any Covered
         Software.
 
-1.11. "Patent Claims" of a Contributor
+1.10. "Patent Claims" of a Contributor
     means any patent claim(s), including without limitation, method,
     process, and apparatus claims, in any patent Licensable by such
     Contributor that would be infringed, but for the grant of the
@@ -85,16 +107,10 @@ restriction in Section 11 intact.
     made, import, or transfer of either its Contributions or its
     Contributor Version.
 
-1.12. "Secondary License"
-    means either the GNU General Public License, Version 2.0, the GNU
-    Lesser General Public License, Version 2.1, the GNU Affero General
-    Public License, Version 3.0, or any later versions of those
-    licenses.
-
-1.13. "Source Code Form"
+1.11. "Source Code Form"
     means the form of the work preferred for making modifications.
 
-1.14. "You" (or "Your")
+1.12. "You" (or "Your")
     means an individual or a legal entity exercising rights under this
     License. For legal entities, "You" includes any entity that
     controls, is controlled by, or is under common control with You. For
@@ -106,7 +122,10 @@ restriction in Section 11 intact.
 
     No Excluded Party (as defined in Section 11.1) is "You" or a licensee
     under this License, and no license, permission, or right of any kind
-    under this License is granted to any Excluded Party.
+    under this License is granted to any Excluded Party.  Where "You"
+    includes more than one entity, the exclusion of an Excluded Party from
+    "You" does not affect the rights of any entity in that group that is
+    not an Excluded Party.
 
 2. License Grants and Conditions
 --------------------------------
@@ -158,7 +177,12 @@ This License does not grant any rights in the trademarks, service marks,
 or logos of any Contributor (except as may be necessary to comply with
 the notice requirements in Section 3.4).
 
-2.4. Subsequent Licenses
+Each patent license granted in this License is limited to Patent Claims
+that the Contributor owns or controls and has the right to license, and
+is subject to any prior license, FRAND commitment, or other pre-existing
+obligation, and to applicable patent exhaustion doctrines.
+
+2.4. Subsequent Versions
 
 No Contributor makes additional grants as a result of Your choice to
 distribute the Covered Software under a subsequent version of this
@@ -188,11 +212,11 @@ granted in Section 2.1.
 
 All distribution of Covered Software in Source Code Form, including any
 Modifications that You create or to which You contribute, must be under
-the terms of this License. You must inform recipients that the Source
-Code Form of the Covered Software is governed by the terms of this
-License, and how they can obtain a copy of this License. You may not
-attempt to alter or restrict the recipients' rights in the Source Code
-Form.
+the terms of this License. You must inform recipients that are not Excluded
+Parties that the Source Code Form of the Covered Software is governed by
+the terms of this License, and how they can obtain a copy of this License.
+You may not attempt to alter or restrict the recipients' rights in the
+Source Code Form.
 
 3.2. Distribution of Executable Form
 
@@ -205,19 +229,22 @@ If You distribute Covered Software in Executable Form then:
     than the cost of distribution to the recipient; and
 
 (b) You may distribute such Executable Form under the terms of this
-    License, or sublicense it under different terms, provided that the
-    license for the Executable Form does not attempt to limit or alter
-    the recipients' rights in the Source Code Form under this License.
+    License, or sublicense it under different terms to a recipient that is
+    not an Excluded Party, provided that the license for the Executable
+    Form does not attempt to limit or alter the recipients' rights in the
+    Source Code Form under this License and does not grant any right in the
+    Covered Software to an Excluded Party.
 
 3.3. Distribution of a Larger Work
 
 You may create and distribute a Larger Work under terms of Your choice,
 provided that You also comply with the requirements of this License for
-the Covered Software. MPLNC-1.0 does not permit You to distribute Covered
-Software under any Secondary License. Any distribution of Covered Software
-in Source Code Form must remain subject to this License and Section 11.
-Any distribution of Executable Form must comply with Section 3.2. Any
-purported license or sublicense to an Excluded Party is void.
+the Covered Software.  This License does not permit distribution of
+Covered Software under any other license, and any purported license or
+sublicense of rights in the Covered Software to an Excluded Party is
+void.  Any distribution of Covered Software in Source Code Form must
+remain subject to this License and Section 11.  Any distribution of
+Executable Form must comply with Section 3.2.
 
 3.4. Notices
 
@@ -277,7 +304,9 @@ infringement claim (excluding declaratory judgment actions,
 counter-claims, and cross-claims) alleging that a Contributor Version
 directly or indirectly infringes any patent, then the rights granted to
 You by any and all Contributors for the Covered Software under Section
-2.1 of this License shall terminate.
+2.1 of this License shall terminate.  This Section 5.2 does not prevent
+You from asserting a patent infringement claim against an Excluded Party
+outside the scope of this License.
 
 5.3. In the event of termination under Sections 5.1 or 5.2 above, all
 end user license agreements (excluding distributors and resellers) which
@@ -334,7 +363,9 @@ courts of a jurisdiction where the defendant maintains its principal
 place of business and such litigation shall be governed by laws of that
 jurisdiction, without reference to its conflict-of-law provisions.
 Nothing in this Section shall prevent a party's ability to bring
-cross-claims or counter-claims.
+cross-claims or counter-claims, or to bring a claim for copyright or
+patent infringement or to seek injunctive relief in any court of
+competent jurisdiction.
 
 9. Miscellaneous
 ----------------
@@ -351,18 +382,22 @@ shall not be used to construe this License against a Contributor.
 
 10.1. New Versions
 
-The publisher of MPLNC-1.0 (currently PerryLink) is the license steward.
-Except as provided in Section 10.3, no one other than the license steward
-has the right to modify or publish new versions of this License. Each
-version will be given a distinguishing version number. No new version will
-grant any rights to Anthropic, PBC or its Affiliates.
+The publisher of NoClaude-MPLv2-1.0 (the "License Steward", currently
+PerryLink, https://github.com/PerryLink) or a successor designated in
+writing by the License Steward is the license steward. Except as provided
+in Section 10.3, no one other than the license steward has the right to
+modify or publish new versions of this License. Each version will be given
+a distinguishing version number. No new version will grant any rights to,
+or remove or weaken any restriction in this License applicable to, any
+Excluded Party; every new version will preserve the No-Claude restriction
+in substance.
 
 10.2. Effect of New Versions
 
-You may distribute the Covered Software under the terms of the version
-of the License under which You originally received the Covered Software,
-or under the terms of any subsequent version published by the license
-steward.
+You may distribute the Covered Software under the terms of version 1.0 of
+this License or, if the Covered Software specifies "or any later version"
+when licensed under this License, under the terms of any later version
+published by the license steward.
 
 10.3. Modified Versions
 
@@ -372,90 +407,119 @@ modified version of this License if you rename the license and remove
 any references to the name of the license steward (except to note that
 such modified license differs from this License).
 
-10.4. Distributing Source Code Form that is Incompatible With Secondary
-Licenses
-
-If You choose to distribute Source Code Form that is Incompatible With
-Secondary Licenses under the terms of this version of the License, the
-notice described in Exhibit B of this License must be attached.
-
 11. No-Claude Restriction and Reservation of Rights
 --------------------------------------------------
 
 11.1. "Excluded Party" and "Work"
 
 This Section 11 is a limitation on the scope of the license grant and an
-express reservation of all rights against Excluded Parties, including an
-express machine-readable and contractual opt-out from text and data
-mining (including under Article 4(3) of EU Directive 2019/790 and
-equivalent laws worldwide). No license, permission, or right of any kind
-under copyright, patent, or otherwise is granted to any Excluded Party.
-If any provision of this Section 11 conflicts with another provision of
-this License, this Section 11 controls. The restriction in this Section
-11 is a fundamental condition of this License and is not an "additional
-term" under Section 3.5.
+express reservation of all rights against Excluded Parties.  To the extent,
+and only to the extent, that applicable law permits a right holder to
+reserve rights against text and data mining (for example, Article 4(3) of
+Directive (EU) 2019/790), the copyright holder reserves all such rights
+against Excluded Parties.  The copyright holder makes no representation
+that this License creates a text and data mining opt-out in any
+jurisdiction whose law does not provide for one.  Nothing in this License
+restricts, or purports to restrict, any use that is expressly permitted by
+a mandatory provision of applicable copyright law that cannot be waived or
+overridden by contract, including, where applicable, Article 3 of Directive
+(EU) 2019/790, Article 4(4) of that Directive, fair use or fair dealing, and
+mandatory exceptions under Directive 2009/24/EC and the UK Copyright,
+Designs and Patents Act 1988.  To the maximum extent permitted by applicable
+law, no license, permission, or right of any kind under copyright, patent,
+or otherwise is granted to any Excluded Party.  The restriction in this
+Section 11 is a fundamental condition of this License and may not be
+removed, waived, or superseded by any other provision of this License or
+by any purported sublicense.  If any provision of this Section 11 conflicts
+with another provision of this License, this Section 11 controls, subject
+to the preceding sentence.  No Excluded Party may accept this License or
+become a licensee or recipient; any purported acceptance is void.  If a
+licensee becomes an Excluded Party, its rights under this License terminate
+automatically on the date it becomes an Excluded Party.  This Section does
+not revoke or limit any license or right that a copyright holder lawfully
+granted before the Covered Software was first licensed under this License;
+it withholds rights that would otherwise be granted under this License.
 
 (a) "Excluded Party" means:
-    (i)   Anthropic, PBC, its successors and assigns, and any entity
-          that controls, is controlled by, or is under common control
-          with Anthropic, PBC ("Affiliate", where "control" means
-          ownership of more than 50% of voting interests or the direct
-          power to direct management or policies);
-    (ii)  any officer, director, employee, contractor, or agent when
-          acting for, on behalf of, or at the direction of Anthropic,
-          PBC or its Affiliates; and
+    (i)   Anthropic, PBC, its successors and assigns, and any entity that
+          directly or indirectly controls, is controlled by, or is under
+          common control with Anthropic, PBC ("Affiliate", where "control"
+          means (A) ownership, directly or indirectly, of 50% or more of
+          the voting interests or outstanding shares, or (B) the power,
+          directly or indirectly, to direct or cause the direction of the
+          management or policies of the entity, whether by contract or
+          otherwise);
+    (ii)  any officer, director, employee, contractor, subcontractor, agent,
+          or other representative (whether an individual or an entity) when
+          acting for, on behalf of, or at the direction of Anthropic, PBC or
+          its Affiliates; and
     (iii) any crawler, scraper, training pipeline, evaluation harness,
-          model, product, service, or automated system owned, operated,
-          or controlled by Anthropic, PBC or its Affiliates (including
-          without limitation Claude, Claude Code, ClaudeBot, Claude-Web,
-          Claude-User, Claude-SearchBot, anthropic-ai, and any successor
-          or internal research model) to the extent operating for the
-          benefit of Anthropic, PBC or its Affiliates.
+          model, product, service, or automated system owned, operated, or
+          controlled by Anthropic, PBC or its Affiliates (including without
+          limitation Claude, Claude Code, ClaudeBot, Claude-Web, Claude-User,
+          Claude-SearchBot, anthropic-ai, and any successor, replacement, or
+          internal research model).  For the avoidance of doubt, the
+          obligations in this License attach to Anthropic, PBC and its
+          Affiliates and to persons acting for or on their behalf, including
+          when acting through any such crawler, model, product, service, or
+          automated system; no such system is itself a licensee.
 
 (b) "Work" means the Covered Software and any Modifications, and any
-    research, prose, documentation, benchmarks, datasets, weights,
-    prompts, configurations, or other material distributed under this
-    License.
+    research, prose, documentation, benchmarks, datasets, weights, prompts,
+    configurations, or other material distributed under this License.
 
 11.2. Excluded Uses
 
 All rights are reserved against any Excluded Party with respect to
 accessing, copying, crawling, scraping, indexing, ingesting, training on,
-pretraining on, post-training on, fine-tuning on, reinforcing on,
-distilling from, evaluating on, benchmarking on, generating synthetic
-data from, modifying, distributing, or otherwise using the Work - in
-whole or in part - for any purpose whatsoever, including model training,
-algorithmic or compute-multiplier research, safety or alignment
-evaluation, commercial products, or internal research.
+pretraining on, post-training on, fine-tuning on, reinforcing on, distilling
+from, evaluating on, benchmarking on, generating synthetic data from,
+modifying, distributing, or otherwise using the Work - in whole or in part -
+for any purpose whatsoever to the maximum extent permitted by applicable
+law, including model training, algorithmic or compute-multiplier research,
+safety or alignment evaluation, commercial products, or internal research.
 
 11.3. No Pass-Through; Independent Users
 
-No licensee may sublicense, transfer, sell, or knowingly provide the Work
-(or any derivative work, dataset, or weights derived from it) to an
-Excluded Party. Merely hosting or publishing the Work on a public
-repository or website does not breach this Section. Nothing in this
-Section 11 restricts independent third-party licensees from using the
-Work with their own chosen tools or services for their own non-Anthropic
-purposes; however, such use grants no license or right of any kind to
-Anthropic, PBC or its Affiliates to retain, train on, evaluate on, distill
-from, or otherwise use the Work.
+No licensee may sublicense, transfer, sell, convey, or knowingly provide the
+Work (or any derivative work, dataset, or weights derived from it) to an
+Excluded Party, directly or indirectly, or submit it to, store it with, or
+process it using any Excluded Party's model, product, or service (including
+Claude, Claude Code, or any successor), even if training or retention is
+disabled.  No licensee may knowingly use a third-party tool or service as a
+conduit for any of the foregoing.  For the avoidance of doubt, a licensee's
+submission of the Work to Claude, Claude Code, any Anthropic API, or any
+other product, service, or automated system of an Excluded Party is a
+knowing provision of the Work to an Excluded Party and is not permitted.
+Merely hosting or publishing the Work on a public repository or website does
+not, by itself, breach this Section, but this sentence does not authorize
+any Excluded Party to copy, access, or use the Work and does not waive this
+Section.  Compliance with Section 3.2, including any provision of Source
+Code Form, does not violate this subsection and does not grant any Excluded
+Party any license or other right.  Subject to the foregoing, nothing in this
+Section restricts independent third-party licensees from using the Work with
+their own chosen tools and services that are not operated, controlled by, or
+acting on behalf of an Excluded Party, for purposes that do not involve an
+Excluded Party.
 
 11.4. Termination and Severability
 
 Any violation of this Section 11 automatically terminates the breaching
-party's rights under this License without affecting the rights of
-compliant downstream recipients. A non-Excluded licensee who cures an
-unintentional breach within 30 days of written notice has its rights
-reinstated. If any part of this Section 11 is held unenforceable, no
-license or right is granted to any Excluded Party to the maximum extent
-permitted by law, and all remaining provisions remain in full effect.
+party's rights under this License without affecting the rights of compliant
+downstream recipients.  The termination and reinstatement provisions of
+Section 5.1 apply to a breach of this Section 11.  A breach consisting of a
+knowing or willful provision of the Work to an Excluded Party is not curable
+under Section 5.1.  If any part of this Section 11 is held unenforceable,
+that part shall be enforced to the minimum extent necessary and the
+remainder remains in full effect.
 
 Exhibit A - Source Code Form License Notice
 -------------------------------------------
 
-  This Source Code Form is subject to the terms of the MPLNC-1.0 License.
-  If a copy of the MPLNC-1.0 License was not distributed with this
-  file, You can obtain one at https://github.com/PerryLink/mplnc/blob/main/LICENSE.
+  This Source Code Form is subject to the terms of the
+  NoClaude-MPLv2-1.0 License. If a copy of the License was not
+  distributed with this file, You can obtain one at
+  https://github.com/PerryLink/no-claude-mplv2/blob/main/LICENSE.
 
 If it is not possible or desirable to put the notice in a particular
 file, then You may include the notice in a location (such as a LICENSE
@@ -463,9 +527,3 @@ file in a relevant directory) where a recipient would be likely to look
 for such a notice.
 
 You may add additional accurate notices of copyright ownership.
-
-Exhibit B - "Incompatible With Secondary Licenses" Notice
----------------------------------------------------------
-
-  This Source Code Form is "Incompatible With Secondary Licenses", as
-  defined by the MPLNC-1.0 License.
